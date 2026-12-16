@@ -1,0 +1,18 @@
+CI/CD Pipeline Setup Guide
+Jenkins + GitHub + Nginx Deployment
+Step-by-Step Setup Guide
+Author: Praveen
+
+Overview
+This guide walks you through setting up a complete CI/CD pipeline using Jenkins, GitHub, and Nginx. When a code change is pushed to GitHub, Jenkins automatically detects it, pulls the latest code, and deploys it to the Nginx web server — all without any manual intervention.
+Tool Purpose Nginx
+Web server to serve the portfolio website Jenkins
+CI/CD automation server (runs on port 8080) GitHub
+Source code repository; triggers Jenkins builds Jenkinsfile
+Pipeline script stored in the repository rootOverview
+This guide walks you through setting up a complete CI/CD pipeline using Jenkins, GitHub, and Nginx. When a code change is pushed to GitHub, Jenkins automatically detects it, pulls the latest code, and deploys it to the Nginx web server — all without any manual intervention.
+Tool Purpose Nginx
+Web server to serve the portfolio website Jenkins
+CI/CD automation server (runs on port 8080) GitHub
+Source code repository; triggers Jenkins builds Jenkinsfile
+Pipeline script stored in the repository root
