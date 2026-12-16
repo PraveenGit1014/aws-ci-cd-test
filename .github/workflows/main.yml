@@ -1,0 +1,17 @@
+name: Deploy to Nginx
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    runs-on: self-hosted # Nginx server par runner install hona chahiye
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Deploy to Nginx
+        run: |
+          rm -rf /usr/share/nginx/html/*
+          cp -r * /usr/share/nginx/html/
